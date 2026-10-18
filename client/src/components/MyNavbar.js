@@ -56,9 +56,6 @@ const MyNavbar = observer(() => {
                         </Nav>
                     )}
                     <label className="gallery-language-picker ml-3">
-                        <span className="gallery-language-picker__icon" aria-hidden="true">
-                            🌐
-                        </span>
                         <select
                             className="gallery-language-select"
                             aria-label="Language"
